@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 مرحباً، أنا منير جويدة
 
-<!--
-**fednydz/fednydz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+مطوّر تطبيقات Android وأدوات أتمتة، وصانع محتوى تعليمي من الجزائر.
 
-Here are some ideas to get you started:
+## ما أعمل عليه
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📱 **تطبيقات Android** عملية بالعربية، بواجهات RTL كاملة
+- 🤖 **بوتات وأتمتة** على Cloudflare Workers وTelegram وMessenger وWhatsApp
+- 🌐 **مواقع ومدونات** بـ WordPress وBlogger مع تحسين SEO
+- 🎓 **محتوى تعليمي** لطلبة البكالوريا على يوتيوب
+
+## مشاريع مختارة
+
+- [n8n-site-monitor](https://github.com/fednydz/n8n-site-monitor) — مراقبة مواقع كل ساعة عبر GitHub Actions مع تنبيهات بريدية
+- [MO APK](https://mounirdjouida-apk.blogspot.com) — دليل تطبيقات مفتوحة المصدر
+- [موقعي](https://mounirdjouida.com) — مقالات تقنية وتعليمية
+
+## روابطي
+
+- 🌍 الموقع: [mounirdjouida.com](https://mounirdjouida.com)
+- ▶️ يوتيوب: [@mounir-djouida](https://www.youtube.com/@mounir-djouida)
+
+---
+
+*Building Android apps, automation tools and Arabic educational content.*
